@@ -1,0 +1,17 @@
+{
+  "name": "Woven TLS — Inline QC Scanner",
+  "short_name": "Woven TLS QC",
+  "start_url": "/pwa/inline",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f172a",
+  "theme_color": "#059669",
+  "description": "Fast offline-capable Inline QC Traffic Light System scanner for woven garment sewing lines.",
+  "icons": [
+    {
+      "src": "/pwa/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
